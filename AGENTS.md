@@ -12,7 +12,7 @@ Treat `go.mod` as the source of truth for versions and replacements.
   replacement once upstream replaces silent RTA sockets.
 - `go-nethernet` owns the NetherNet HTTP signaling client (`endpoint`) that
   relays join offers. Use it rather than hand-rolling `/v1/join` requests.
-  It currently uses the `HashimTheArab/go-nethernet` fork's `lunar` branch.
+  It currently uses the `lumineproxy/go-nethernet` fork.
 - `gophertunnel` owns Xbox signaling, room announcements, session metadata, and
   multiplayer token verification. It currently uses the
   `lumineproxy/gophertunnel` fork, which carries the merged 1.26.70

@@ -21,7 +21,7 @@ Go-first building blocks:
   friends.
 - `github.com/df-mc/go-nethernet` for the NetherNet HTTP signaling client.
 - `github.com/sandertv/gophertunnel`, using the
-  `HashimTheArab/gophertunnel` fork, for Xbox signaling, room
+  `lumineproxy/gophertunnel` fork, for Xbox signaling, room
   announcements, and `minecraft/p2p`-compatible session metadata.
 
 ## CLI
