@@ -15,8 +15,10 @@ Treat `go.mod` as the source of truth for versions and replacements.
   It currently uses the `HashimTheArab/go-nethernet` fork's `lunar` branch.
 - `gophertunnel` owns Xbox signaling, room announcements, session metadata, and
   multiplayer token verification. It currently uses the
-  `HashimTheArab/gophertunnel` fork. Before removing the replacement, verify that
-  upstream supports the Xbox friend-list NetherNet behavior used here.
+  `lumineproxy/gophertunnel` fork, which carries the merged 1.26.70
+  (protocol 2259) updates. The matching `go-nethernet`, `go-raknet`, and
+  `webrtc/v4` replacements are the same pins the Lumine proxy builds against;
+  keep them synchronized when bumping.
 - `go-raknet` is only an indirect dependency; its replacement matches the one
   gophertunnel's fork builds against.
 

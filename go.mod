@@ -1,6 +1,6 @@
 module github.com/HashimTheArab/go-mcxboxbroadcast
 
-go 1.26.2
+go 1.27.3
 
 require (
 	github.com/coder/websocket v1.8.14
@@ -65,8 +65,10 @@ require (
 )
 
 replace (
-	github.com/df-mc/go-nethernet => github.com/hashimthearab/go-nethernet v0.0.0-20261122191312-3a7d9b5732d2
+	github.com/df-mc/go-nethernet => github.com/lumineproxy/go-nethernet v0.0.0-20261127220755-8805766e0ca0
 	github.com/df-mc/go-xsapi/v2 => github.com/hashimthearab/go-xsapi/v2 v2.0.0-20261123133254-8804876c85e2
-	github.com/sandertv/go-raknet => github.com/hashimthearab/go-raknet v1.15.1-0.20261108113906-d4f2a990a702
-	github.com/sandertv/gophertunnel => github.com/hashimthearab/gophertunnel v1.25.3-0.20261208225521-296239eab546
+	github.com/sandertv/go-raknet => github.com/moon-committee/go-raknet v0.0.0-20261113053258-85dea03d20b8
+	github.com/sandertv/gophertunnel => github.com/lumineproxy/gophertunnel v0.0.0-20261209022525-b83f4154d888
 )
+
+replace github.com/pion/webrtc/v4 => github.com/lumineproxy/webrtc/v4 v4.0.0-20261030215920-b9bbfecffbc3
